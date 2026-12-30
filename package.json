@@ -33,7 +33,7 @@
     "serialize-javascript": "^7.0.5"
   },
   "dependencies": {
-    "@iobroker/adapter-core": "^3.4.3",
+    "@iobroker/adapter-core": "^3.5.0",
     "bonjour-service": "^1.4.4"
   },
   "devDependencies": {
